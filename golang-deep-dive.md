@@ -8,17 +8,17 @@
 1. Companies currently using Go throughout the world  
 
 ## development environment
-1. [installing go and uninstalling go](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/01_intalling_go.md )  
-1. [go modules](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/02_go_modules.md )  
-1. [additional setup environment](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/03_additional-setup-environment.md )  
-1. [go workspace](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/03_go_workspace.md )  
-1. [go env](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/04_go_env.md )  
-1. [go get](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/05_go_ge.mdt )  
-1. [Go commands](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/06_Go-commands.md )  
-1. [Package management](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/07_Package_management.md )   
-1. [go module](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/08_go_module.md )   
-1. [environment variables program](https://github.com/MaazMS/Golang/tree/master/golang_deep_dive/02_development-environment/environment%20variables%20program) 
-    1. [go environment variables](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/environment%20variables%20program/go_environment_variables.md )  
+1. [installing go and uninstalling go](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/01_intalling_go.md)
+1. [go modules](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/02_go_modules.md)
+1. [additional setup environment](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/03_additional-setup-environment.md) 
+1. [go workspace](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/03_go_workspace.md)
+1. [go env](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/04_go_env.md)
+1. [go get](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/05_go_ge.md) 
+1. [Go commands](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/06_Go-commands.md)
+1. [Package management](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/07_Package_management.md)  
+1. [go module](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/08_go_module.md)
+1. [environment variables program](https://github.com/MaazMS/Golang/tree/master/golang_deep_dive/02_development-environment/environment%20variables%20program)
+    1. [go environment variables](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/environment%20variables%20program/go_environment_variables.md) 
     1. get_env.go  
     1. lookup.go  
     1. setenv.go  
