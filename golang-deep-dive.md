@@ -9,7 +9,6 @@
 
 ## development environment
 1. [installing go and uninstalling go](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/01_intalling_go.md)
-1. [go modules](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/02_go_modules.md)
 1. [additional setup environment](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/03_additional-setup-environment.md) 
 1. [go workspace](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/03_go_workspace.md)
 1. [go env](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/02_development-environment/04_go_env.md)
@@ -38,10 +37,24 @@
 1. [conversion not casting](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/10_conversion_not_casting.md)   
 1. Programs   
    1. [hello world](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/hello-world/main.go)
-     1. [Short declaration operator](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/Short%20declaration%20operator/main.go)
-    1. [var keyword](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/var_keyword/mian.go)
+   1. [Short declaration operator](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/Short%20declaration%20operator/main.go)
+   1. [var keyword](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/var_keyword/mian.go)
    1. [Exploring type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/Exploring%20type%20/main.go)
    1. [Zero value](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/Zero%20value%20/main.go)
-    1. [fmt package](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/fmt%20package/main.go)
+   1. [fmt package](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/fmt%20package/main.go)
    1. [creating your own type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/creating%20your%20own%20type/main.go) 
-   1. [conversion not casting](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/creating%20your%20own%20type/main.go)
+   1. [conversion not casting](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/03_Variables_values_type/creating%20your%20own%20type/main.go)   
+   
+##  Programming fundamentals  
+1. [Bool type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/01_Bool_type.md)  
+1. [How computers work](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/02_How_computers_work.md)  
+1. [Numeric types](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/03_Numeric_types.md)
+1. [String_type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/04_String_type.md)
+1. [Constants](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/06_Constants.md)
+1. [Iota](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/07_%20Iota.md) 
+1. Programs  
+   1. [Bool type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/Bool%20type/main.go)  
+   1. [Number Type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/Number%20Type/main.go)  
+   1. [String type](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/String%20type/main.go)  
+   1. [Constants](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/Constants/main.go)  
+   1. [Iota](https://github.com/MaazMS/Golang/blob/master/golang_deep_dive/04_Programming_fundamentals/Iota/main.go)
